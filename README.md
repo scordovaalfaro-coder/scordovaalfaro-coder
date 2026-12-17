@@ -1,6 +1,7 @@
 # Bryan Córdova
 
 **Webs y sistemas a medida para negocios · Node.js · TypeScript · WordPress · APIs**
+
 Estudiante de Ingeniería de Software en la UPC · Lima, Perú · [LinkedIn](https://www.linkedin.com/in/bryan-sebasti%C3%A1n-c%C3%B3rdova-alfaro-a17347445/)
 
 Construyo software a partir de problemas concretos: levanto requisitos, defino la arquitectura y reviso cada entrega con tests y revisiones de seguridad. Trabajo con IA como herramienta de desarrollo y en cada proyecto digo qué parte hizo la IA y qué parte hice yo.
@@ -17,10 +18,10 @@ Construyo software a partir de problemas concretos: levanto requisitos, defino l
 |---|---|---|---|
 | [**Zona VIP Gym**](https://github.com/scordovaalfaro-coder/zona-vip-gym-panel) | Panel de gestión para un gimnasio: socios, pagos (efectivo/Yape), clases y reportes de ingresos; instalable en el celular | Node.js, Express, PostgreSQL (Supabase), JWT, Railway | ✅ Funcional |
 | [**Football MCP Server**](https://github.com/scordovaalfaro-coder/football-mcp-server) | 13 herramientas MCP para que Claude consulte datos de API-Football; 126 tests y auditoría de seguridad | TypeScript, Node.js, MCP, zod, Vitest, Docker | ✅ Funcional con datos simulados · 🛠 prueba con API real pendiente |
-| **Web corporativa MEP** | Presentar servicios de ingeniería y facilitar el contacto | WordPress, Elementor | ✅ Implementada |
+| [**MEP WordPress Demo**](https://github.com/scordovaalfaro-coder/mep-wordpress-demo) | Web corporativa de práctica para una consultora de ingeniería, editable con clics; plugin propio con API REST y formularios | WordPress, Elementor, PHP, Docker | 🧪 Demo local con datos ficticios |
 | **Kadr** | Edición audiovisual conversacional asistida por IA | Arquitectura modular | 🛠 En desarrollo |
 
-> ✅ = implementado y demostrable · 🛠 = en desarrollo; describo el alcance planificado, no funciones terminadas.
+> ✅ = implementado y demostrable · 🧪 = práctica local, no publicada · 🛠 = en desarrollo; describo el alcance planificado, no funciones terminadas.
 
 ### Otros proyectos
 
@@ -28,11 +29,11 @@ Construyo software a partir de problemas concretos: levanto requisitos, defino l
 
 ## Tecnologías
 
-**Lenguajes:** JavaScript, TypeScript, Python, C++, SQL, Luau
-**Backend y datos:** Node.js, Express, API REST, JWT, PostgreSQL, Supabase, SQLite
-**Web:** HTML, CSS, WordPress, Elementor
-**Herramientas:** Git, GitHub, Docker, Railway, Vitest
-**Ingeniería:** requisitos, POO, estructuras de datos, patrones de diseño, diseño modular
+- **Lenguajes:** JavaScript, TypeScript, Python, C++, SQL, Luau
+- **Backend y datos:** Node.js, Express, API REST, JWT, PostgreSQL, Supabase, SQLite
+- **Web:** HTML, CSS, WordPress, Elementor
+- **Herramientas:** Git, GitHub, Docker, Railway, Vitest
+- **Ingeniería:** requisitos, POO, estructuras de datos, patrones de diseño, diseño modular
 
 ## Formación
 
