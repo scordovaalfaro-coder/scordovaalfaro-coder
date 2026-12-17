@@ -4,7 +4,7 @@
 
 Estudiante de Ingeniería de Software en la UPC · Lima, Perú · [LinkedIn](https://www.linkedin.com/in/bryan-sebasti%C3%A1n-c%C3%B3rdova-alfaro-a17347445/)
 
-Construyo software a partir de problemas concretos: levanto requisitos, defino la arquitectura y reviso cada entrega con tests y revisiones de seguridad. Trabajo con IA como herramienta de desarrollo y en cada proyecto digo qué parte hizo la IA y qué parte hice yo.
+Construyo software a partir de problemas concretos: levanto requisitos, defino la arquitectura y reviso cada entrega con tests y revisiones de seguridad. Uso asistentes de IA como parte de mi flujo de desarrollo.
 
 ## Qué puedo hacer por tu negocio
 
@@ -46,4 +46,4 @@ Disponible para proyectos freelance de alcance definido. Escríbeme por [LinkedI
 
 ---
 
-**English:** Software Engineering student at UPC (Lima, Peru). I build websites, custom management systems and API/MCP integrations for small businesses with Node.js, TypeScript, PostgreSQL and WordPress. I use AI as a development tool and state clearly which parts it wrote. Open to freelance projects with a defined scope.
+**English:** Software Engineering student at UPC (Lima, Peru). I build websites, custom management systems and API/MCP integrations for small businesses with Node.js, TypeScript, PostgreSQL and WordPress. I use AI assistants as part of my development workflow. Open to freelance projects with a defined scope.
