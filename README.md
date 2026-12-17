@@ -1,38 +1,48 @@
 # Bryan Córdova
 
-**Software Engineering student · Full-stack development · AI-assisted product development**
+**Webs y sistemas a medida para negocios · Node.js · TypeScript · WordPress · APIs**
+Estudiante de Ingeniería de Software en la UPC · Lima, Perú · [LinkedIn](https://www.linkedin.com/in/bryan-sebasti%C3%A1n-c%C3%B3rdova-alfaro-a17347445/)
 
-Lima, Peru | Universidad Peruana de Ciencias Aplicadas (UPC) | [LinkedIn](https://www.linkedin.com/in/bryan-sebasti%C3%A1n-c%C3%B3rdova-alfaro-a17347445/)
+Construyo software a partir de problemas concretos: levanto requisitos, defino la arquitectura y reviso cada entrega con tests y revisiones de seguridad. Trabajo con IA como herramienta de desarrollo y en cada proyecto digo qué parte hizo la IA y qué parte hice yo.
 
-I build software around concrete problems, from requirements and system design to implementation, integration and validation. I am currently studying Software Engineering and developing independent portfolio projects. I use AI as a development tool while taking responsibility for architectural decisions and reviewing the results.
+## Qué puedo hacer por tu negocio
 
-## Selected projects / Proyectos destacados
+- **Web profesional** en WordPress: informativa, autogestionable, con WhatsApp y formulario de contacto.
+- **Sistema administrativo a medida**: login seguro, panel de gestión, reportes y API REST (Node.js, Express, PostgreSQL).
+- **Integraciones**: conectar APIs externas y asistentes de IA mediante MCP (Model Context Protocol).
 
-| Project | What it demonstrates | Status |
-| --- | --- | --- |
-| **Kadr** | Conversational audiovisual editing, modular architecture, product planning and AI-assisted implementation. | In development |
-| **Zona VIP Gym** | Full-stack management application: Node.js, Express, REST API, JWT authentication, user/admin roles, Supabase and Railway. | Portfolio project |
-| **Aetherials** | Original Roblox RPG: game systems, interfaces, combat and data persistence using Luau; 3D collaboration. | In development |
-| **MCP Football** | TypeScript and Node.js server integrating API-Football through Model Context Protocol (MCP). | Portfolio project |
-| **MEP corporate website** | WordPress and Elementor website for presenting engineering services and facilitating contact. | Portfolio project |
+## Proyectos
 
-> Some projects are still in development or privately maintained. This page summarizes their scope; it does not claim that all features are production-ready or that every source repository is public.
+| Proyecto | Qué resuelve | Stack | Estado |
+|---|---|---|---|
+| [**Zona VIP Gym**](https://github.com/scordovaalfaro-coder/zona-vip-gym-panel) | Panel de gestión para un gimnasio: socios, pagos (efectivo/Yape), clases y reportes de ingresos; instalable en el celular | Node.js, Express, PostgreSQL (Supabase), JWT, Railway | ✅ Funcional |
+| [**Football MCP Server**](https://github.com/scordovaalfaro-coder/football-mcp-server) | 13 herramientas MCP para que Claude consulte datos de API-Football; 126 tests y auditoría de seguridad | TypeScript, Node.js, MCP, zod, Vitest, Docker | ✅ Funcional con datos simulados · 🛠 prueba con API real pendiente |
+| **Web corporativa MEP** | Presentar servicios de ingeniería y facilitar el contacto | WordPress, Elementor | ✅ Implementada |
+| **Kadr** | Edición audiovisual conversacional asistida por IA | Arquitectura modular | 🛠 En desarrollo |
 
-## Technical skills
+> ✅ = implementado y demostrable · 🛠 = en desarrollo; describo el alcance planificado, no funciones terminadas.
 
-- **Languages:** JavaScript, TypeScript, Python, C++, SQL, Luau.
-- **Web:** HTML, CSS, Node.js, Express, WordPress, Elementor, REST APIs.
-- **Data and deployment:** SQLite, Supabase, JWT-based authentication, Railway, Git and GitHub.
-- **Engineering:** requirements analysis, object-oriented programming, data structures, design patterns, modular design and integration.
-- **AI-assisted development:** structured planning, tool integration, iterative review and validation.
+### Otros proyectos
 
-## Formación y certificaciones
+- **Aetherials** — RPG original en Roblox Studio (Luau + Blender): sistemas de juego, interfaz, combate y persistencia de datos. 🛠 En desarrollo.
 
-- Estudiante de Ingeniería de Software en la UPC.
-- Programación en Python Intermedio — CTIC / Universidad Nacional de Ingeniería (UNI), noviembre de 2026.
+## Tecnologías
+
+**Lenguajes:** JavaScript, TypeScript, Python, C++, SQL, Luau
+**Backend y datos:** Node.js, Express, API REST, JWT, PostgreSQL, Supabase, SQLite
+**Web:** HTML, CSS, WordPress, Elementor
+**Herramientas:** Git, GitHub, Docker, Railway, Vitest
+**Ingeniería:** requisitos, POO, estructuras de datos, patrones de diseño, diseño modular
+
+## Formación
+
+- Ingeniería de Software — Universidad Peruana de Ciencias Aplicadas (UPC), en curso.
+- Programación en Python Intermedio — CTIC, Universidad Nacional de Ingeniería (UNI), noviembre de 2026.
 
 ## Trabajemos juntos
 
-Estoy disponible para proyectos freelance de alcance definido: sitios web, sistemas administrativos, aplicaciones web, automatización e integración de APIs. Mi enfoque es comprender tu necesidad, acordar entregables, implementar y validar una solución mantenible.
+Disponible para proyectos freelance de alcance definido. Escríbeme por [LinkedIn](https://www.linkedin.com/in/bryan-sebasti%C3%A1n-c%C3%B3rdova-alfaro-a17347445/).
 
-Open to freelance collaborations and internship opportunities. Reach out via [LinkedIn](https://www.linkedin.com/in/bryan-sebasti%C3%A1n-c%C3%B3rdova-alfaro-a17347445/).
+---
+
+**English:** Software Engineering student at UPC (Lima, Peru). I build websites, custom management systems and API/MCP integrations for small businesses with Node.js, TypeScript, PostgreSQL and WordPress. I use AI as a development tool and state clearly which parts it wrote. Open to freelance projects with a defined scope.
