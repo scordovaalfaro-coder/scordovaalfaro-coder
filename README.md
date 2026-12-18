@@ -2,7 +2,7 @@
 
 **Webs y sistemas a medida para negocios · Node.js · TypeScript · WordPress · APIs**
 
-Estudiante de Ingeniería de Software en la UPC · Lima, Perú · [LinkedIn](https://www.linkedin.com/in/bryan-sebasti%C3%A1n-c%C3%B3rdova-alfaro-a17347445/)
+Estudiante de Ingeniería de Software en la UPC · Lima, Perú · [Portafolio](https://scordovaalfaro-coder.github.io) · [LinkedIn](https://www.linkedin.com/in/bryan-cordova-dev/)
 
 Construyo software a partir de problemas concretos: levanto requisitos, defino la arquitectura y reviso cada entrega con tests y revisiones de seguridad. Uso asistentes de IA como parte de mi flujo de desarrollo.
 
@@ -42,7 +42,7 @@ Construyo software a partir de problemas concretos: levanto requisitos, defino l
 
 ## Trabajemos juntos
 
-Disponible para proyectos freelance de alcance definido. Escríbeme por [LinkedIn](https://www.linkedin.com/in/bryan-sebasti%C3%A1n-c%C3%B3rdova-alfaro-a17347445/).
+Disponible para proyectos freelance de alcance definido. Escríbeme por [LinkedIn](https://www.linkedin.com/in/bryan-cordova-dev/) o mira mis proyectos en [mi portafolio](https://scordovaalfaro-coder.github.io).
 
 ---
 
