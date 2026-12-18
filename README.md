@@ -38,7 +38,7 @@ Construyo software a partir de problemas concretos: levanto requisitos, defino l
 ## Formación
 
 - Ingeniería de Software — Universidad Peruana de Ciencias Aplicadas (UPC), en curso.
-- Programación en Python Intermedio — CTIC, Universidad Nacional de Ingeniería (UNI), noviembre de 2026.
+- Programación en Python Intermedio — Universidad Nacional de Ingeniería (UNI), Oficina de Tecnologías de la Información · noviembre de 2026 · nota final 20/20.
 
 ## Trabajemos juntos
 
