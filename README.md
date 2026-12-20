@@ -17,6 +17,7 @@ Construyo software a partir de problemas concretos: levanto requisitos, defino l
 | Proyecto | Qué resuelve | Stack | Estado |
 |---|---|---|---|
 | [**Zona VIP Gym**](https://github.com/scordovaalfaro-coder/zona-vip-gym-panel) | Panel de gestión para un gimnasio: socios, pagos (efectivo/Yape), clases y reportes de ingresos; instalable en el celular | Node.js, Express, PostgreSQL (Supabase), JWT, Railway | ✅ Funcional |
+| [**Agenda dental**](https://github.com/scordovaalfaro-coder/turnos-consultorio-demo) | Sistema de citas para consultorio: agenda por profesional, recordatorios de WhatsApp y reserva desde el celular. [Probar la demo](https://scordovaalfaro-coder.github.io/turnos-consultorio-demo/) | HTML, CSS, JavaScript | ✅ Demo en vivo con datos ficticios |
 | [**Football MCP Server**](https://github.com/scordovaalfaro-coder/football-mcp-server) | 13 herramientas MCP para que Claude consulte datos de API-Football; 126 tests y auditoría de seguridad | TypeScript, Node.js, MCP, zod, Vitest, Docker | ✅ Funcional con datos simulados · 🛠 prueba con API real pendiente |
 | [**MEP WordPress Demo**](https://github.com/scordovaalfaro-coder/mep-wordpress-demo) | Web corporativa de práctica para una consultora de ingeniería, editable con clics; plugin propio con API REST y formularios | WordPress, Elementor, PHP, Docker | 🧪 Demo local con datos ficticios |
 | **Kadr** | Edición audiovisual conversacional asistida por IA | Arquitectura modular | 🛠 En desarrollo |
