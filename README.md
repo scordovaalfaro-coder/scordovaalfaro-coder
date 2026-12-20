@@ -1,50 +1,32 @@
 # Bryan Córdova
 
-**Webs y sistemas a medida para negocios · Node.js · TypeScript · WordPress · APIs**
+Desarrollo **webs y sistemas de gestión para pequeños negocios** en Lima, Perú. Trabajo con Node.js, TypeScript, PostgreSQL y WordPress. Estudio Ingeniería de Software en la UPC y estoy disponible para proyectos freelance.
 
-Estudiante de Ingeniería de Software en la UPC · Lima, Perú · [Portafolio](https://scordovaalfaro-coder.github.io) · [LinkedIn](https://www.linkedin.com/in/bryan-cordova-dev/)
+[Ver portafolio](https://scordovaalfaro-coder.github.io/) · [Contactar por LinkedIn](https://www.linkedin.com/in/bryan-cordova-dev/) · [Portfolio in English](https://scordovaalfaro-coder.github.io/en/)
 
-Construyo software a partir de problemas concretos: levanto requisitos, defino la arquitectura y reviso cada entrega con tests y revisiones de seguridad. Uso asistentes de IA como parte de mi flujo de desarrollo.
+## Prueba dos flujos en el navegador
 
-## Qué puedo hacer por tu negocio
+**[Reservar una cita dental](https://scordovaalfaro-coder.github.io/turnos-consultorio-demo/)**  
+En «Vista del paciente», elige un tratamiento y un horario. Reserva con un nombre ficticio y comprueba que la cita aparezca en recepción. La demo prepara recordatorios para copiar. No envía mensajes ni guarda datos al recargar. [Ver código](https://github.com/scordovaalfaro-coder/turnos-consultorio-demo)
 
-- **Web profesional** en WordPress: informativa, autogestionable, con WhatsApp y formulario de contacto.
-- **Sistema administrativo a medida**: login seguro, panel de gestión, reportes y API REST (Node.js, Express, PostgreSQL).
-- **Integraciones**: conectar APIs externas y asistentes de IA mediante MCP (Model Context Protocol).
+**[Registrar un pago de gimnasio](https://scordovaalfaro-coder.github.io/#probar)**  
+Elige un plan y un método de pago. Verás cómo cambian el vencimiento y el total del día. La simulación usa datos ficticios. El [panel de Zona VIP Gym](https://github.com/scordovaalfaro-coder/zona-vip-gym-panel) es un encargo real que incluye socios, clases y reportes de ingresos. Está hecho con Express, PostgreSQL en Supabase y JWT, y se instala en el celular como PWA.
 
-## Proyectos
+## Otros proyectos
 
-| Proyecto | Qué resuelve | Stack | Estado |
-|---|---|---|---|
-| [**Zona VIP Gym**](https://github.com/scordovaalfaro-coder/zona-vip-gym-panel) | Panel de gestión para un gimnasio: socios, pagos (efectivo/Yape), clases y reportes de ingresos; instalable en el celular | Node.js, Express, PostgreSQL (Supabase), JWT, Railway | ✅ Funcional |
-| [**Agenda dental**](https://github.com/scordovaalfaro-coder/turnos-consultorio-demo) | Sistema de citas para consultorio: agenda por profesional, recordatorios de WhatsApp y reserva desde el celular. [Probar la demo](https://scordovaalfaro-coder.github.io/turnos-consultorio-demo/) | HTML, CSS, JavaScript | ✅ Demo en vivo con datos ficticios |
-| [**Football MCP Server**](https://github.com/scordovaalfaro-coder/football-mcp-server) | 13 herramientas MCP para que Claude consulte datos de API-Football; 126 tests y auditoría de seguridad | TypeScript, Node.js, MCP, zod, Vitest, Docker | ✅ Funcional con datos simulados · 🛠 prueba con API real pendiente |
-| [**MEP WordPress Demo**](https://github.com/scordovaalfaro-coder/mep-wordpress-demo) | Web corporativa de práctica para una consultora de ingeniería, editable con clics; plugin propio con API REST y formularios | WordPress, Elementor, PHP, Docker | 🧪 Demo local con datos ficticios |
-| **Kadr** | Edición audiovisual conversacional asistida por IA | Arquitectura modular | 🛠 En desarrollo |
+- **[MEP en WordPress](https://github.com/scordovaalfaro-coder/mep-wordpress-demo)**. Sitio editable en Elementor para una consultora ficticia. Plugin propio en PHP para proyectos, descargas y formularios. Demo local con Docker.
+- **[Football MCP Server](https://github.com/scordovaalfaro-coder/football-mcp-server)**. Integración de TypeScript con 13 herramientas MCP y 126 pruebas automatizadas con Vitest. Se ha probado con datos simulados. Sigue pendiente la validación con API-Football en vivo.
+- **Kadr**. Editor audiovisual con IA en desarrollo. Trabajo en los requisitos, la arquitectura modular y la integración de la edición conversacional con el control manual.
+- **Aetherials**. RPG en desarrollo con Roblox Studio, Luau y Blender. Diseño de sistemas de combate, inventario, interfaces y persistencia de datos.
 
-> ✅ = implementado y demostrable · 🧪 = práctica local, no publicada · 🛠 = en desarrollo; describo el alcance planificado, no funciones terminadas.
+## Cómo trabajo
 
-### Otros proyectos
+Defino contigo el problema, el alcance y los criterios de aceptación. Muestro avances, integro las piezas y reviso el código con pruebas funcionales y controles de seguridad. Uso asistentes de IA durante el desarrollo. Al entregar, incluyo el código y una guía de uso.
 
-- **Aetherials** — RPG original en Roblox Studio (Luau + Blender): sistemas de juego, interfaz, combate y persistencia de datos. 🛠 En desarrollo.
+**Herramientas** · JavaScript, TypeScript, HTML, CSS, PHP, Python, C++, SQL, Luau, Node.js, Express, API REST, PostgreSQL, SQLite, Supabase, WordPress, Elementor, Docker, Railway, Git y Vitest.
 
-## Tecnologías
-
-- **Lenguajes:** JavaScript, TypeScript, Python, C++, SQL, Luau
-- **Backend y datos:** Node.js, Express, API REST, JWT, PostgreSQL, Supabase, SQLite
-- **Web:** HTML, CSS, WordPress, Elementor
-- **Herramientas:** Git, GitHub, Docker, Railway, Vitest
-- **Ingeniería:** requisitos, POO, estructuras de datos, patrones de diseño, diseño modular
-
-## Formación
-
-- Ingeniería de Software — Universidad Peruana de Ciencias Aplicadas (UPC), en curso.
-- Programación en Python Intermedio — Universidad Nacional de Ingeniería (UNI), Oficina de Tecnologías de la Información · noviembre de 2026 · nota final 20/20.
-
-## Trabajemos juntos
-
-Disponible para proyectos freelance de alcance definido. Escríbeme por [LinkedIn](https://www.linkedin.com/in/bryan-cordova-dev/) o mira mis proyectos en [mi portafolio](https://scordovaalfaro-coder.github.io).
+**Formación** · Ingeniería de Software en la Universidad Peruana de Ciencias Aplicadas (en curso). Programación en Python Intermedio, Oficina de Tecnologías de la Información de la UNI, noviembre de 2026 (20/20).
 
 ---
 
-**English:** Software Engineering student at UPC (Lima, Peru). I build websites, custom management systems and API/MCP integrations for small businesses with Node.js, TypeScript, PostgreSQL and WordPress. I use AI assistants as part of my development workflow. Open to freelance projects with a defined scope.
+**English** · I build websites, booking tools, management dashboards and API integrations for small businesses. I study Software Engineering at UPC in Lima, Peru. I use AI assistants in development and review and test the resulting code. [Explore my work](https://scordovaalfaro-coder.github.io/en/) or [tell me about your project](https://www.linkedin.com/in/bryan-cordova-dev/).
