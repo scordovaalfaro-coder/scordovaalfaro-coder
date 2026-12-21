@@ -1,16 +1,14 @@
 # Bryan Córdova
 
-Desarrollo **webs y sistemas de gestión para pequeños negocios** en Lima, Perú. Trabajo con Node.js, TypeScript, PostgreSQL y WordPress. Estudio Ingeniería de Software en la UPC y estoy disponible para proyectos freelance.
+Desarrollo **webs y sistemas de gestión para pequeños negocios** en Lima, Perú, con Node.js, TypeScript, PostgreSQL y WordPress. Disponible para proyectos freelance.
 
-[Ver portafolio](https://scordovaalfaro-coder.github.io/) · [Contactar por LinkedIn](https://www.linkedin.com/in/bryan-cordova-dev/) · [Portfolio in English](https://scordovaalfaro-coder.github.io/en/)
+**Pruébalos en el navegador:** [Reservar una cita dental](https://scordovaalfaro-coder.github.io/turnos-consultorio-demo/#paciente) · [Registrar un pago de gimnasio](https://scordovaalfaro-coder.github.io/#probar) · [Portafolio](https://scordovaalfaro-coder.github.io/) · [LinkedIn](https://www.linkedin.com/in/bryan-cordova-dev/) · [English](https://scordovaalfaro-coder.github.io/en/)
 
-## Prueba dos flujos en el navegador
+## Proyectos principales
 
-**[Reservar una cita dental](https://scordovaalfaro-coder.github.io/turnos-consultorio-demo/)**  
-En «Vista del paciente», elige un tratamiento y un horario. Reserva con un nombre ficticio y comprueba que la cita aparezca en recepción. La demo prepara recordatorios para copiar. No envía mensajes ni guarda datos al recargar. [Ver código](https://github.com/scordovaalfaro-coder/turnos-consultorio-demo)
+**[Agenda dental](https://scordovaalfaro-coder.github.io/turnos-consultorio-demo/#paciente)**. Reserva como paciente y mira cómo la cita aparece en recepción, donde se puede reprogramar, cancelar o recordar por WhatsApp. Incluye 17 pruebas automáticas con Playwright y usa datos ficticios. [Código](https://github.com/scordovaalfaro-coder/turnos-consultorio-demo)
 
-**[Registrar un pago de gimnasio](https://scordovaalfaro-coder.github.io/#probar)**  
-Elige un plan y un método de pago. Verás cómo cambian el vencimiento y el total del día. La simulación usa datos ficticios. El [panel de Zona VIP Gym](https://github.com/scordovaalfaro-coder/zona-vip-gym-panel) es un encargo real que incluye socios, clases y reportes de ingresos. Está hecho con Express, PostgreSQL en Supabase y JWT, y se instala en el celular como PWA.
+**[Zona VIP Gym](https://scordovaalfaro-coder.github.io/#probar)**. Panel hecho por encargo para un gimnasio real: socios, pagos, clases y reportes de ingresos. Usa Express, PostgreSQL en Supabase y JWT, y se instala en el celular como PWA. La simulación del pago en el portafolio usa datos ficticios. [Código](https://github.com/scordovaalfaro-coder/zona-vip-gym-panel)
 
 ## Otros proyectos
 
@@ -23,7 +21,7 @@ Elige un plan y un método de pago. Verás cómo cambian el vencimiento y el tot
 
 Defino contigo el problema, el alcance y los criterios de aceptación. Muestro avances, integro las piezas y reviso el código con pruebas funcionales y controles de seguridad. Uso asistentes de IA durante el desarrollo. Al entregar, incluyo el código y una guía de uso.
 
-**Herramientas** · JavaScript, TypeScript, HTML, CSS, PHP, Python, C++, SQL, Luau, Node.js, Express, API REST, PostgreSQL, SQLite, Supabase, WordPress, Elementor, Docker, Railway, Git y Vitest.
+**Herramientas** · JavaScript, TypeScript, HTML, CSS, PHP, Python, C++, SQL, Luau, Node.js, Express, API REST, PostgreSQL, SQLite, Supabase, WordPress, Elementor, Docker, Railway, Git, Vitest y Playwright.
 
 **Formación** · Ingeniería de Software en la Universidad Peruana de Ciencias Aplicadas (en curso). Programación en Python Intermedio, Oficina de Tecnologías de la Información de la UNI, noviembre de 2026 (20/20).
 
